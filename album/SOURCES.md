@@ -1,0 +1,10 @@
+# Fuentes y derechos
+
+Las portadas y grabaciones pertenecen a sus titulares. La disponibilidad pública no concede licencia para republicarlas. Para publicar, verifica permisos; si no los tienes, utiliza enlaces o reproductores oficiales y sustituye las portadas por recursos autorizados. El script descarga únicamente carátulas desde metadatos públicos, no audio. Los reproductores externos están sujetos a sus términos, cookies y disponibilidad regional.
+
+- YOKO: https://music.apple.com/us/album/yoko-single/1683433145 ; video https://www.youtube.com/watch?v=T89IqbAF9Ik ; visualizer https://www.youtube.com/watch?v=m7xXSUvEk0o ; álbum https://shop.alvarodiaz.com/products/sayonara-cd . El sencillo es de 2023; SAYONARA es de 2024.
+- SOLO POR VOS: https://music.apple.com/us/album/solo-por-vos-single/1575249402 ; https://www.sonymusic.es/novedad/trueno-solo-por-vos/ ; https://open.spotify.com/track/0qhynIDQPUYENhtIQ3TUyE . El sencillo es de 2021; BIEN O MAL es de 2022. La escena usa una atmósfera fría editorial; no incorpora fotogramas del video.
+- Día tras día: https://open.spotify.com/album/6nz72sfPeeDMBslamOBT3R ; https://open.spotify.com/track/0vkcyC4KUteZGNYAzTLSv0 ; agenda: https://www.elcolombiano.com/historico/cepeda_goza_dia_tras_dia-EJEC_45980 .
+- Festival: https://www.portamerica.co/ ; https://portamerica.es/portamerica-lleva-a-colombia-su-modelo-de-musica-ga/ ; https://www.comfama.com/sala-de-prensa/lanzamiento-Colombia-Festival-PortAmerica-medellin/ ; https://www.ticketmaster.co/event/festival-portamerica-medellin-2027 ; https://pulepapp.mincultura.gov.co/Informespublicos/EventoFichap/285580 . Cartel aportado por el usuario: public/assets/festival/portamerica-oficial-2027.webp (conversión sin pérdida del PNG recibido). No se verificó licencia de redistribución; confirmar permisos antes de publicar. Colores amarillo, rojo y negro inspirados en el logotipo de la web oficial; boleto conmemorativo original, no oficial.
+- Fotos personales: pendientes; usar solo con permiso de las personas retratadas.
+- Fuentes tipográficas: paquetes Fontsource, licencias incluidas en node_modules. Iconos Lucide: ISC.

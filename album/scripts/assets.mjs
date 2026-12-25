@@ -1,0 +1,5 @@
+// Descarga portadas desde metadatos oficiales; no descarga audio.
+import {mkdir,writeFile,access} from 'node:fs/promises';
+const dir='public/assets/covers'; await mkdir(dir,{recursive:true});
+const sources=[['yoko','https://itunes.apple.com/lookup?id=1683433145&entity=album'],['solo','https://itunes.apple.com/lookup?id=1575249402&entity=album'],['dia','https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Falbum%2F6nz72sfPeeDMBslamOBT3R']];
+for(const [name,url] of sources){const path=`${dir}/${name}.jpg`;try{await access(path);continue;}catch{} try{const r=await fetch(url,{signal:AbortSignal.timeout(15000)});if(!r.ok)throw Error(r.status);const j=await r.json();const art=j.results?.find(x=>x.artworkUrl100)?.artworkUrl100?.replace(/\d+x\d+bb/, '1000x1000') || j.thumbnail_url;if(!art)throw Error('sin portada');const img=await fetch(art,{signal:AbortSignal.timeout(15000)});if(!img.ok)throw Error(img.status);await writeFile(path,Buffer.from(await img.arrayBuffer()));console.log('Portada:',path);}catch(e){console.warn(`Falta ${path}: ${e.message}. Añádela manualmente.`);}}
